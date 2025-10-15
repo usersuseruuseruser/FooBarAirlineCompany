@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FooBarAirlineCompany.API", "FooBarAirlineCompany.API\FooBarAirlineCompany.API.csproj", "{550D1993-A7F5-48D6-9695-50EF9FA117FD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{7227EE20-F8A2-4AEA-BA1C-A0106A1FB5BA}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FooBarAirlineCompany.Application", "FooBarAirlineCompany.Application\FooBarAirlineCompany.Application.csproj", "{3971D62E-2440-4378-942D-F22C173FF39C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FooBarAirlineCompany.DataAccess", "FooBarAirlineCompany.DataAccess\FooBarAirlineCompany.DataAccess.csproj", "{75413E6A-D51E-40BC-895D-E91E3CE240F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FooBarAirlineCompany.Domain", "FooBarAirlineCompany.Domain\FooBarAirlineCompany.Domain.csproj", "{D464F357-2770-408E-B3E1-81A493784859}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{550D1993-A7F5-48D6-9695-50EF9FA117FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{550D1993-A7F5-48D6-9695-50EF9FA117FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{550D1993-A7F5-48D6-9695-50EF9FA117FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{550D1993-A7F5-48D6-9695-50EF9FA117FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3971D62E-2440-4378-942D-F22C173FF39C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3971D62E-2440-4378-942D-F22C173FF39C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3971D62E-2440-4378-942D-F22C173FF39C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3971D62E-2440-4378-942D-F22C173FF39C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75413E6A-D51E-40BC-895D-E91E3CE240F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75413E6A-D51E-40BC-895D-E91E3CE240F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75413E6A-D51E-40BC-895D-E91E3CE240F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75413E6A-D51E-40BC-895D-E91E3CE240F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D464F357-2770-408E-B3E1-81A493784859}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D464F357-2770-408E-B3E1-81A493784859}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D464F357-2770-408E-B3E1-81A493784859}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D464F357-2770-408E-B3E1-81A493784859}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
